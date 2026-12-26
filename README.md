@@ -35,6 +35,7 @@ Página interativa sobre as invenções da Pré-História, parte do projeto cole
 - 💻 **HTML5 / CSS3** – Estrutura e design responsivo
 - 🟨 **JavaScript** – Lógica e interatividade da página web
 - ⚙️ **C#** – Lógica de programação
+- 🎮 **Unity** – Desenvolvimento de jogos
 - 📱 **React Native** – Desenvolvimento de aplicações mobile
 - 🗄️ **MySQL** – Aprendizado e prática de banco de dados relacional  
 - 🎨 **Modelagem 3D (Blender)** – Criação de objetos, cenários e animações
