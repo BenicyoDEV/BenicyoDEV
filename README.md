@@ -12,6 +12,9 @@ Gosto de unir **programação**, **modelagem 3D** e **criatividade** para dar vi
 
 
 
+### 🍄 [Dígito Demo 1.0](https://benicyodev.itch.io/digito)
+Jogo 3D de plataforma onde você programa o mundo para restaurá-lo do Vírus Cogumelo. Feito em Unity e C#. Já disponível para jogar!
+
 ### 🎮 [Pixel Hub](https://github.com/BenicyoDEV/GameCenter)
 Sistema de gerenciamento de jogadores e torneios, com login, cadastro, criação de torneios e histórico de competições, usando armazenamento sql.
 
